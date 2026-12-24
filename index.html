@@ -1,76 +1,356 @@
-<!DOCTYPE html>
-<html>
 
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>My Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Portfolio of Aatif Khan S, Electronics and Computer Engineering student.">
+
+    <title>Aatif Khan S | Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <h1>AATIF KHAN S</h1>
-        <p>B.TECH ELECTRONICS AND COMPUTER ENGINEERING</p>
-    </header>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="#home" class="logo">AK.</a>
 
-    <nav>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#resume">Resume</a>
+            <a href="#contact">Contact</a>
+        </div>
     </nav>
 
-    <section id="about" class="card">
-        <h2>About Me</h2>
-        <p>
-            I am a second-year B.Tech Electronics and Computer Engineering student at B. S. Abdur Rahman Crescent
-            Institute of Science and Technology with a CGPA of 9.27. I am passionate about software development and
-            continuously improving my programming skills through hands-on projects. My interests include Python
-            programming, web development, databases, and problem-solving. I enjoy building practical applications that
-            strengthen my technical knowledge and prepare me for real-world engineering challenges.
-        </p>
-    </section>
 
-    <section id="projects">
-        <h2>Projects</h2>
+    <!-- Home Section -->
+    <header id="home" class="hero">
 
-        <div class="project-container">
+        <div class="hero-content">
 
-            <div class="project-card">
-                <h3>Python Calculator</h3>
-                <p>Basic calculator using Python.</p>
-            </div>
+            <p class="intro">HELLO, I'M</p>
 
-            <div class="project-card">
-                <h3>Portfolio Website</h3>
-                <p>Responsive portfolio website.</p>
-            </div>
+            <h1>Aatif Khan S</h1>
 
-            <div class="project-card">
-                <h3>Student Management System</h3>
-                <p>Manage Student Database.</p>
+            <h2>B.Tech Electronics and Computer Engineering</h2>
+
+            <p class="hero-description">
+                Aspiring Software Developer with an interest in Data Analytics,
+                Artificial Intelligence and Web Development. Passionate about
+                learning new technologies and building practical solutions.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">
+                    Explore My Work
+                </a>
+
+                <a href="#contact" class="btn secondary-btn">
+                    Get In Touch
+                </a>
             </div>
 
         </div>
+
+    </header>
+
+
+    <!-- About Section -->
+    <section id="about" class="section">
+
+        <div class="section-heading">
+            <p class="section-subtitle">GET TO KNOW ME</p>
+            <h2>About Me</h2>
+        </div>
+
+        <div class="about-card">
+
+            <p>
+                I am a second-year B.Tech Electronics and Computer Engineering
+                student at B. S. Abdur Rahman Crescent Institute of Science and
+                Technology with a CGPA of 9.13/10.
+
+                I have a strong interest in software development, data analytics,
+                artificial intelligence and emerging technologies.
+
+                I have experience with Python, SQL, SAS, HTML, CSS and Power BI
+                through academic projects and industry-oriented training.
+
+                I enjoy exploring new technologies, solving problems and
+                developing practical applications to strengthen my technical
+                knowledge and prepare for real-world challenges.
+            </p>
+
+        </div>
+
     </section>
 
-    <section id="contact" class="card">
-        <h2>Contact</h2>
 
-        <p>Email: <a href="mailto:aatifk117.edu31@gmail.com">aatifk117.edu31@gmail.com</a></p>
+    <!-- Education Section -->
+    <section id="education" class="section">
 
-        <p>
+        <div class="section-heading">
+            <p class="section-subtitle">MY ACADEMIC BACKGROUND</p>
+            <h2>Education</h2>
+        </div>
 
-            GitHub:
-            <a href="https://github.com/aatifkhan31" target="_blank">github.com/aatifkhan31</a>
-        </p>
-        <p>
+        <div class="education-container">
 
-            Linkedin:
-            <a href="https://www.linkedin.com/in/aatif-khan-8767571b4/"
-                target="_blank">linkedin.com/in/aatif-khan-8767571b4</a>
-        </p>
+            <div class="education-card">
+                <h3>B.Tech Electronics and Computer Engineering</h3>
+
+                <p class="institution">
+                    B. S. Abdur Rahman Crescent Institute of Science and Technology
+                </p>
+
+                <p>2024 – 2028</p>
+
+                <p class="cgpa">CGPA: 9.13/10</p>
+            </div>
+
+
+            <div class="education-card">
+                <h3>Higher Secondary Education</h3>
+
+                <p class="institution">Alpha School</p>
+
+                <p>2023 – 2024</p>
+
+                <p class="cgpa">Percentage: 77%</p>
+            </div>
+
+
+            <div class="education-card">
+                <h3>Secondary Education</h3>
+
+                <p class="institution">Vruksha Montessori School</p>
+
+                <p>2021 – 2022</p>
+
+                <p class="cgpa">Percentage: 83%</p>
+            </div>
+
+        </div>
+
     </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+
+        <div class="section-heading">
+            <p class="section-subtitle">MY TECHNICAL EXPERTISE</p>
+            <h2>Technical Skills</h2>
+        </div>
+
+        <div class="skills-container">
+
+            <div class="skill-card">
+                <h3>Programming & Query Languages</h3>
+
+                <div class="skill-tags">
+                    <span>Python</span>
+                    <span>SQL</span>
+                    <span>SAS</span>
+                </div>
+            </div>
+
+
+            <div class="skill-card">
+                <h3>Web Technologies</h3>
+
+                <div class="skill-tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+            </div>
+
+
+            <div class="skill-card">
+                <h3>Tools & Databases</h3>
+
+                <div class="skill-tags">
+                    <span>Power BI</span>
+                    <span>MySQL</span>
+                    <span>Microsoft Excel</span>
+                </div>
+            </div>
+
+
+            <div class="skill-card">
+                <h3>Areas of Interest</h3>
+
+                <div class="skill-tags">
+                    <span>Data Analytics</span>
+                    <span>Software Development</span>
+                    <span>Artificial Intelligence</span>
+                    <span>Machine Learning</span>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+
+        <div class="section-heading">
+            <p class="section-subtitle">WHAT I'VE BUILT</p>
+            <h2>My Projects</h2>
+        </div>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <span class="project-number">01</span>
+
+                <h3>Student Management System</h3>
+
+                <p class="project-tech">Python | CSV File Handling</p>
+
+                <p>
+                    Developed a menu-driven application to add, delete, search
+                    and view student records. Includes average mark calculation
+                    and persistent data storage using CSV files.
+                </p>
+            </div>
+
+
+            <div class="project-card">
+                <span class="project-number">02</span>
+
+                <h3>Responsive Portfolio Website</h3>
+
+                <p class="project-tech">HTML | CSS</p>
+
+                <p>
+                    Designed and developed a personal portfolio website to
+                    showcase my profile, technical skills, projects and
+                    contact information with a responsive layout.
+                </p>
+            </div>
+
+
+            <div class="project-card">
+                <span class="project-number">03</span>
+
+                <h3>Simple Calculator</h3>
+
+                <p class="project-tech">Python | Math Module</p>
+
+                <p>
+                    Created a calculator application supporting arithmetic
+                    operations, powers and square roots, with input validation
+                    and error handling.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Resume Section -->
+    <section id="resume" class="section">
+
+        <div class="section-heading">
+            <p class="section-subtitle">MY PROFESSIONAL PROFILE</p>
+            <h2>My Resume</h2>
+
+            <p class="resume-description">
+                View my resume below or download a copy for future reference.
+            </p>
+        </div>
+
+        <div class="resume-container">
+
+            <div class="resume-actions">
+
+                <a href="resume.pdf" download="Aatif_Khan_Resume.pdf"
+                   class="btn primary-btn">
+                    Download Resume
+                </a>
+
+                <a href="resume.pdf" target="_blank"
+                   class="btn secondary-btn">
+                    Open in New Tab
+                </a>
+
+            </div>
+
+            <div class="resume-preview">
+
+                <iframe
+                    src="resume.pdf"
+                    title="Aatif Khan Resume"
+                    width="100%"
+                    height="700px">
+                </iframe>
+
+            </div>
+
+            <p class="resume-fallback">
+                If the preview does not load,
+                <a href="resume.pdf" target="_blank">click here to view my resume</a>.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+
+        <div class="section-heading">
+            <p class="section-subtitle">LET'S CONNECT</p>
+            <h2>Contact Me</h2>
+        </div>
+
+        <div class="contact-card">
+
+            <p>
+                Feel free to connect with me through email or my professional
+                profiles.
+            </p>
+
+            <div class="contact-links">
+
+                <a href="mailto:aatifk117.edu31@gmail.com">
+                    Email
+                </a>
+
+                <a href="https://github.com/aatifkhan31" target="_blank">
+                    GitHub
+                </a>
+
+                <a href="https://linkedin.com/in/aatif-khan-8767571b4/"
+                   target="_blank">
+                    LinkedIn
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Aatif Khan S. All Rights Reserved.</p>
+
+        <a href="#home">Back to Top ↑</a>
+    </footer>
 
 </body>
-
 </html>
