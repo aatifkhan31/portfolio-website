@@ -89,7 +89,7 @@ section {
 
 
 /* =========================
-   HERO SECTION
+   HERO
 ========================= */
 
 .hero {
@@ -100,16 +100,8 @@ section {
     position: relative;
     overflow: hidden;
     background:
-        radial-gradient(
-            ellipse at 85% 30%,
-            rgba(14, 116, 170, 0.20),
-            transparent 40%
-        ),
-        radial-gradient(
-            ellipse at 20% 90%,
-            rgba(30, 64, 120, 0.20),
-            transparent 40%
-        ),
+        radial-gradient(ellipse at 85% 30%, rgba(14, 116, 170, 0.20), transparent 40%),
+        radial-gradient(ellipse at 20% 90%, rgba(30, 64, 120, 0.20), transparent 40%),
         linear-gradient(135deg, #080e1b, #0c1b30);
     border-bottom: 1px solid var(--border);
 }
@@ -184,9 +176,6 @@ section {
     gap: 14px;
     flex-wrap: wrap;
 }
-
-
-/* HERO DETAILS */
 
 .hero-details {
     display: flex;
@@ -368,7 +357,7 @@ section {
 
 
 /* =========================
-   ABOUT SECTION
+   ABOUT
 ========================= */
 
 .about-layout {
@@ -439,9 +428,6 @@ section {
     font-size: 9px;
     letter-spacing: 1.5px;
 }
-
-
-/* ABOUT CONTENT */
 
 .about-content {
     display: flex;
@@ -617,7 +603,7 @@ section {
 
 
 /* =========================
-   SKILLS
+   TECHNICAL EXPERTISE
 ========================= */
 
 .skills-container {
@@ -681,7 +667,7 @@ section {
 
 
 /* =========================
-   PROJECTS
+   FEATURED PROJECTS
 ========================= */
 
 .projects-container {
@@ -738,7 +724,7 @@ section {
 }
 
 
-/* CSS CALCULATOR */
+/* CALCULATOR DESIGN */
 
 .calculator-display {
     background: #07111e;
@@ -769,7 +755,7 @@ section {
 }
 
 
-/* CSS BROWSER WINDOW */
+/* BROWSER DESIGN */
 
 .browser-window {
     width: 190px;
@@ -831,7 +817,7 @@ section {
 }
 
 
-/* CSS DATABASE TABLE */
+/* DATABASE DESIGN */
 
 .database-table {
     width: 100%;
@@ -966,11 +952,7 @@ section {
 .contact-section {
     overflow: hidden;
     background:
-        radial-gradient(
-            ellipse at 50% 100%,
-            rgba(14, 116, 170, 0.13),
-            transparent 50%
-        );
+        radial-gradient(ellipse at 50% 100%, rgba(14, 116, 170, 0.13), transparent 50%);
 }
 
 .contact-card {
